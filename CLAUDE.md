@@ -22,6 +22,9 @@ ruff format .
 
 # unit tests -- everything, or a single subpackage / file / test
 MPLBACKEND=Agg pytest -q -n auto --dist worksteal
+# only the tests affected by your changes since the record was written (what CI runs on a
+# push; add the same two options to the doctest command, with another record)
+MPLBACKEND=Agg python -m pytest -p docs.affected_tests --affected=.affected/unit.json -q -n auto --dist worksteal
 pytest mathematicskit/linalg/tests
 pytest mathematicskit/numerical_analysis/tests/test_interpolation.py::test_lagrange_is_exact_for_polynomial_up_to_degree -q
 
@@ -38,7 +41,7 @@ pip install -e ".[docs]"
 cd docs && make html
 ```
 
-All of lint, unit tests, doctests, and mypy run in CI (`.github/workflows/ci.yml`) across Python 3.10-3.14 on Linux and macOS, plus a no-numba test job (which also uploads coverage, since coverage cannot trace `@njit`-compiled bodies) and a distribution build/`twine check`. `.github/workflows/docs.yml` builds the Sphinx site from the last passing build's cache, re-running only the gallery examples whose code changed. Releases publish to PyPI from `.github/workflows/release.yml` when a GitHub release is published. Unlike physicskit, `pytest-xdist` is not a test dependency here, so there's no `-n auto` parallel flag -- just `pytest -q`.
+All of lint, unit tests, doctests, and mypy run in CI (`.github/workflows/ci.yml`) across Python 3.10-3.15, plus a no-numba test job (which also uploads coverage, since coverage cannot trace `@njit`-compiled bodies) and a distribution build/`twine check`. `.github/workflows/docs.yml` builds the Sphinx site from the last passing build's cache, re-running only the gallery examples whose code changed. Releases publish to PyPI from `.github/workflows/release.yml` when a GitHub release is published. A push or PR runs only the affected tests (`docs/affected_tests.py`), on Linux; the full suite, with coverage and on macOS too, runs nightly and before a release.
 
 ## Architecture
 
