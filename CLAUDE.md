@@ -31,13 +31,14 @@ MPLBACKEND=Agg pytest --doctest-modules mathematicskit --ignore-glob="*/tests/*"
 # type check (blocking in CI)
 mypy mathematicskit
 
-# docs (re-executes examples/*/plot_*.py via sphinx-gallery -- the only way
-# to catch a broken example; do this if you touch docs/ or examples/)
+# docs (sphinx-gallery executes the examples/*/plot_*.py that are new, or that ran
+# code changed since (docs/gallery_cache.py) -- the only way to catch a broken
+# example; do this if you touch docs/ or examples/)
 pip install -e ".[docs]"
 cd docs && make html
 ```
 
-All of lint, unit tests, doctests, and mypy run in CI (`.github/workflows/ci.yml`) across Python 3.10-3.14 on Linux and macOS, plus a no-numba test job (which also uploads coverage, since coverage cannot trace `@njit`-compiled bodies) and a distribution build/`twine check`. `.github/workflows/docs.yml` builds the Sphinx site, re-running every gallery example. Releases publish to PyPI from `.github/workflows/release.yml` when a GitHub release is published. Unlike physicskit, `pytest-xdist` is not a test dependency here, so there's no `-n auto` parallel flag -- just `pytest -q`.
+All of lint, unit tests, doctests, and mypy run in CI (`.github/workflows/ci.yml`) across Python 3.10-3.14 on Linux and macOS, plus a no-numba test job (which also uploads coverage, since coverage cannot trace `@njit`-compiled bodies) and a distribution build/`twine check`. `.github/workflows/docs.yml` builds the Sphinx site from the last passing build's cache, re-running only the gallery examples whose code changed. Releases publish to PyPI from `.github/workflows/release.yml` when a GitHub release is published. Unlike physicskit, `pytest-xdist` is not a test dependency here, so there's no `-n auto` parallel flag -- just `pytest -q`.
 
 ## Architecture
 
