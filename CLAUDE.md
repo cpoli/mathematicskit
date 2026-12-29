@@ -21,12 +21,12 @@ ruff check .
 ruff format .
 
 # unit tests -- everything, or a single subpackage / file / test
-MPLBACKEND=Agg pytest -q
+MPLBACKEND=Agg pytest -q -n auto --dist worksteal
 pytest mathematicskit/linalg/tests
 pytest mathematicskit/numerical_analysis/tests/test_interpolation.py::test_lagrange_is_exact_for_polynomial_up_to_degree -q
 
 # docstring examples (every subpackage's doctests)
-MPLBACKEND=Agg pytest --doctest-modules mathematicskit --ignore-glob="*/tests/*"
+MPLBACKEND=Agg pytest -n auto --dist worksteal --doctest-modules mathematicskit --ignore-glob="*/tests/*"
 
 # type check (blocking in CI)
 mypy mathematicskit
