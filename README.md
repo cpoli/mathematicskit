@@ -24,17 +24,12 @@ that reproduces it.
 - **For students:** watch Newton's method converge quadratically while
   bisection converges linearly, see the Runge phenomenon appear, trace the
   Feigenbaum route to chaos, all in a few lines each.
-- **For instructors:** 18 domains, one consistent API, and hundreds of
+- **For instructors:** 18 domains, one consistent API, and 350
   gallery examples, each downloadable as a notebook or runnable in the
   browser, ready to hand out as course material.
 - **Built on numpy/scipy:** production-grade library routines under the
   hood, with algorithms hand-rolled only where the steps themselves are
   what you're learning (see [Design](#design)).
-
-mathematicskit is part of a family of packages --
-[physicskit](https://github.com/cpoli/physicskit), **mathematicskit**
-and [chemistrykit](https://github.com/cpoli/chemistrykit) -- that share
-the same architecture, API conventions, and history-driven documentation.
 
 ## Install
 
@@ -241,6 +236,19 @@ cd docs && make html
 
 See `docs/source/history/` for a chronology of each domain's foundational
 results, linked to the corresponding implementation at each step.
+
+## Related toolkits
+
+mathematicskit belongs to a family of Python toolkits for learning and teaching,
+built the same way:
+
+- [blockchainkit](https://github.com/cpoli/blockchainkit) -- cryptography, consensus and blockchain systems
+- [chemistrykit](https://github.com/cpoli/chemistrykit) -- computational chemistry
+- [earthsciencekit](https://github.com/cpoli/earthsciencekit) -- Earth-system science
+- [engineeringkit](https://github.com/cpoli/engineeringkit) -- computational engineering
+- [financialkit](https://github.com/cpoli/financialkit) -- quantitative finance
+- [physicskit](https://github.com/cpoli/physicskit) -- computational physics
+- [tbkit](https://github.com/cpoli/tbkit) -- tight-binding models, band topology and quantum transport
 
 ## Citation
 
