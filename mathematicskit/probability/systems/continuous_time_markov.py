@@ -50,7 +50,12 @@ def ctmc_transition_matrix(generator, t: float) -> np.ndarray:
     >>> bool(np.isclose(P[0, 1], (1 - np.exp(-2.0)) / 4))
     True
     """
-    return linalg.expm(t * _check_generator(generator))
+    Qt = t * _check_generator(generator)
+    if Qt.shape == (2, 2):
+        # Older SciPy (1.10, 1.11) overflows to nan on 2x2 matrices at long
+        # times; an empty, unreachable third state avoids it.
+        return linalg.expm(np.pad(Qt, (0, 1)))[:2, :2]
+    return linalg.expm(Qt)
 
 
 def ctmc_stationary_distribution(generator) -> np.ndarray:

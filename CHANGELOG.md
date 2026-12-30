@@ -17,6 +17,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- `ctmc_transition_matrix` returned `nan` for a two-state chain at long times with SciPy
+  1.10 or 1.11.
 - The documentation homepage declares the site root, not `/index.html`, as
   its canonical URL, `og:url` and sitemap entry, so search engines can
   index the address that other sites link to.

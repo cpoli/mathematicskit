@@ -97,6 +97,8 @@ def test_ctmc_two_state_closed_form():
     P = ctmc_transition_matrix([[-a, a], [b, -b]], t)
     assert P[0, 1] == pytest.approx(a / (a + b) * (1 - np.exp(-(a + b) * t)))
     assert np.allclose(P.sum(axis=1), 1.0)
+    # Long after settling: nan with SciPy 1.10 before the 2x2 case was avoided.
+    assert np.allclose(ctmc_transition_matrix([[-a, a], [b, -b]], 1e5), [[b / (a + b), a / (a + b)]] * 2)
 
 
 def test_ctmc_semigroup_and_stationarity():
