@@ -54,7 +54,7 @@ cached.
 
 :func:`njit` is re-exported here for writing those callbacks: it is
 :func:`numba.njit` when Numba is installed (``pip install
-mathematicskit[fast]``) and a no-op decorator otherwise, with
+"mathematicskit[fast]"``) and a no-op decorator otherwise, with
 :data:`HAS_NUMBA` reporting which.
 """
 
