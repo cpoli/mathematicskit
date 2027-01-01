@@ -657,7 +657,7 @@ its worst case is exponential, yet the method is famously efficient in
 practice. Together with interior-point methods, it remains one of the
 two workhorses of large-scale linear programming.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.optimization.systems.linear_programming.linear_program()</span></code>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.linprog()</span></code></a>, which chooses between a dual
+wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.linprog()</span></code>, which chooses between a dual
 simplex method and an interior-point method depending on the problem’s
 structure.</p>
 <p><em>References:</em> G. B. Dantzig, “Maximization of a Linear Function of
@@ -815,7 +815,7 @@ found so far is discarded (<em>bounded</em>). Combined with Ralph Gomory’s
 cutting planes (1958), branch-and-bound is the basis of every modern
 mixed-integer programming solver.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.optimization.systems.linear_programming.integer_linear_program()</span></code>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html#scipy.optimize.milp" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.milp()</span></code></a>, whose HiGHS solver uses
+wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.milp()</span></code>, whose HiGHS solver uses
 branch-and-cut, the modern descendant of Land and Doig’s method.</p>
 <p><em>References:</em> A. H. Land and A. G. Doig, “An Automatic Method of
 Solving Discrete Programming Problems,” Econometrica 28(3) (1960),
@@ -895,7 +895,7 @@ to a non-stationary point), yet it became one of the most widely used
 optimization methods in science and engineering. It is unrelated to
 Dantzig’s simplex method for linear programming.</p>
 <p><em>Implementation:</em> <a class="reference internal" href="../api/optimization.html#mathematicskit.optimization.NelderMead" title="mathematicskit.optimization.systems.direct_search.NelderMead"><code class="xref py py-class docutils literal notranslate"><span class="pre">mathematicskit.optimization.systems.direct_search.NelderMead</span></code></a>
-wraps the <code class="docutils literal notranslate"><span class="pre">&quot;Nelder-Mead&quot;</span></code> method of <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.minimize()</span></code></a>,
+wraps the <code class="docutils literal notranslate"><span class="pre">&quot;Nelder-Mead&quot;</span></code> method of <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.minimize()</span></code>,
 recording the iterate path so it can be compared with the gradient-based
 methods.</p>
 <p><em>References:</em> J. A. Nelder and R. Mead, “A Simplex Method for Function
@@ -942,7 +942,7 @@ evaluations alone, giving superlinear convergence without ever forming
 a second derivative. More than five decades later it is still the
 default general-purpose optimizer in most numerical software.</p>
 <p><em>Implementation:</em> <a class="reference internal" href="../api/optimization.html#mathematicskit.optimization.BFGS" title="mathematicskit.optimization.systems.newton_quasi_newton.BFGS"><code class="xref py py-class docutils literal notranslate"><span class="pre">mathematicskit.optimization.systems.newton_quasi_newton.BFGS</span></code></a>
-wraps the <code class="docutils literal notranslate"><span class="pre">&quot;BFGS&quot;</span></code> method of <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html#scipy.optimize.minimize" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.minimize()</span></code></a>, recording
+wraps the <code class="docutils literal notranslate"><span class="pre">&quot;BFGS&quot;</span></code> method of <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.minimize()</span></code>, recording
 the iterate path through its callback.
 <a class="reference internal" href="../api/optimization.html#mathematicskit.optimization.NewtonMethod" title="mathematicskit.optimization.systems.newton_quasi_newton.NewtonMethod"><code class="xref py py-class docutils literal notranslate"><span class="pre">NewtonMethod</span></code></a>
 wraps the <code class="docutils literal notranslate"><span class="pre">&quot;Newton-CG&quot;</span></code> method for cases where an exact Hessian, or a
@@ -1004,7 +1004,7 @@ method for combinatorial problems with no exploitable structure.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.optimization.systems.annealing.simulated_annealing()</span></code>
 anneals a real vector or any user-defined state, with a geometric or
 custom cooling schedule, and records the temperatures and energies. The
-tests check the result against <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.dual_annealing.html#scipy.optimize.dual_annealing" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.dual_annealing()</span></code></a>.</p>
+tests check the result against <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.dual_annealing()</span></code>.</p>
 <p><em>References:</em> S. Kirkpatrick, C. D. Gelatt, and M. P. Vecchi,
 “Optimization by Simulated Annealing,” Science 220(4598) (1983),
 671-680; V. Černý, “Thermodynamical Approach to the Traveling Salesman

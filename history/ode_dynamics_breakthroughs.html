@@ -1136,14 +1136,14 @@ is <span class="math notranslate nohighlight">\(O(h^{2k})\)</span>, far better t
 polynomial pieces themselves (“superconvergence”). That theory underlies
 Ascher, Christiansen, and Russell’s COLSYS (1979) and Kierzenka and
 Shampine’s residual-controlled solver behind
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.solve_bvp()</span></code></a>, which uses the related three-point
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.solve_bvp()</span></code>, which uses the related three-point
 Lobatto IIIA scheme. Because the problem is solved globally, a nonlinear
 BVP can have several solutions. Bratu’s problem
 <span class="math notranslate nohighlight">\(y'' + \lambda e^y = 0\)</span>, <span class="math notranslate nohighlight">\(y(0) = y(1) = 0\)</span> has two for
 <span class="math notranslate nohighlight">\(\lambda &lt; 3.51\)</span>, and the initial guess decides which one Newton
 finds.</p>
 <p><em>Implementation:</em> <a class="reference internal" href="../api/integrators.html#mathematicskit.integrators.collocation_bvp" title="mathematicskit.integrators.collocation_bvp"><code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.integrators.collocation_bvp()</span></code></a>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_bvp.html#scipy.integrate.solve_bvp" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.solve_bvp()</span></code></a> in the integrators’
+wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.solve_bvp()</span></code> in the integrators’
 <code class="docutils literal notranslate"><span class="pre">rhs(state,</span> <span class="pre">x,</span> <span class="pre">params)</span></code> convention and returns a
 <a class="reference internal" href="../api/integrators.html#mathematicskit.integrators.BVPResult" title="mathematicskit.integrators.BVPResult"><code class="xref py py-class docutils literal notranslate"><span class="pre">BVPResult</span></code></a>. The tests recover
 <span class="math notranslate nohighlight">\(\sin x\)</span> and both of Bratu’s closed-form solutions.</p>

@@ -686,7 +686,7 @@ eq. (5.3)-(5.4).</p>
 <p>with <span class="math notranslate nohighlight">\(S, S', S''\)</span> continuous across nodes. A <strong>natural</strong> spline
 fixes <span class="math notranslate nohighlight">\(S''(x_0) = S''(x_n) = 0\)</span>; a <strong>clamped</strong> spline instead
 matches prescribed end-slopes <span class="math notranslate nohighlight">\(S'(x_0) = f'_a\)</span>,
-<span class="math notranslate nohighlight">\(S'(x_n) = f'_b\)</span>. Delegates to <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.CubicSpline.html#scipy.interpolate.CubicSpline" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.CubicSpline</span></code></a>
+<span class="math notranslate nohighlight">\(S'(x_n) = f'_b\)</span>. Delegates to <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.CubicSpline</span></code>
 with <code class="docutils literal notranslate"><span class="pre">bc_type=&quot;natural&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">bc_type=((1,</span> <span class="pre">fpa),</span> <span class="pre">(1,</span> <span class="pre">fpb))</span></code>
 respectively. See Burden &amp; Faires, <em>Numerical Analysis</em>, 10th ed.,
 Ch. 3.5, Algorithms 3.4-3.5.</p>
@@ -920,7 +920,7 @@ nova accurata &amp; facilis inveniendi radices aequationum quarumcumque
 generaliter, sine praevia reductione,” Philosophical Transactions 18
 (1694), 136-148; and T. R. Scavo and J. B. Thoo, “On the Geometry of
 Halley’s Method,” American Mathematical Monthly 102 (1995), 417-426.
-The same iteration is what <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.newton.html#scipy.optimize.newton" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.newton()</span></code></a> runs when
+The same iteration is what <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.newton()</span></code> runs when
 given <code class="docutils literal notranslate"><span class="pre">fprime2</span></code>; it is hand-rolled here to expose the iterates.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -974,7 +974,7 @@ difference <span class="math notranslate nohighlight">\(f[x_i, x_i]\)</span> rep
 <p>See C. Hermite, “Sur la formule d’interpolation de Lagrange,” Journal
 für die reine und angewandte Mathematik 84 (1878), 70-79; Burden &amp;
 Faires, <em>Numerical Analysis</em>, 10th ed., Ch. 3.4. Built on
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.KroghInterpolator.html#scipy.interpolate.KroghInterpolator" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.KroghInterpolator</span></code></a>, which accepts repeated
+<code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.KroghInterpolator</span></code>, which accepts repeated
 nodes as derivative conditions (F. T. Krogh, Mathematics of
 Computation 24 (1970), 185-190).</p>
 <dl class="field-list simple">
@@ -1768,7 +1768,7 @@ even where plain iteration converges only linearly (or diverges), and
 without any derivative. See J. F. Steffensen, “Remarks on iteration,”
 Skandinavisk Aktuarietidskrift 16 (1933), 64-72; Burden &amp; Faires,
 <em>Numerical Analysis</em>, 10th ed., Ch. 2.5, Algorithm 2.6. The same
-iteration is <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fixed_point.html#scipy.optimize.fixed_point" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.fixed_point()</span></code></a> with
+iteration is <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.fixed_point()</span></code> with
 <code class="docutils literal notranslate"><span class="pre">method=&quot;del2&quot;</span></code>; it is hand-rolled here to expose the iterates.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2401,7 +2401,7 @@ solves the linear system</p>
 \[p(x_i) + (-1)^i E = f(x_i), \qquad i = 0, \ldots, n + 1,\]</div>
 <p>for <span class="math notranslate nohighlight">\(p\)</span> and the levelled error <span class="math notranslate nohighlight">\(E\)</span>, then moves the
 reference to the alternating extrema of the new error curve (located
-on a fine grid, then polished with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize_scalar.html#scipy.optimize.minimize_scalar" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.minimize_scalar()</span></code></a>), until they are equal to within <cite>tol</cite>. See E. Ya. Remez,
+on a fine grid, then polished with <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.minimize_scalar()</span></code>), until they are equal to within <cite>tol</cite>. See E. Ya. Remez,
 “Sur la détermination des polynômes d’approximation de degré donnée,”
 Comm. Soc. Math. Kharkov (4) 10 (1934), 41-63; L. N. Trefethen,
 <em>Approximation Theory and Approximation Practice</em> (SIAM, 2013), Ch. 10.</p>

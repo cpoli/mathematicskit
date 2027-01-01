@@ -591,7 +591,7 @@ extremes only when the points fall exactly on a straight line. After
 both variables are standardized, it is also the slope of the regression
 line, which is exactly Galton’s regression toward the mean.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.correlation.pearson_correlation()</span></code>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html#scipy.stats.pearsonr" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.pearsonr()</span></code></a>. The tests check the coefficient
+wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.pearsonr()</span></code>. The tests check the coefficient
 against the defining formula and its p-value against the t-statistic
 <span class="math notranslate nohighlight">\(r\sqrt{(n-2)/(1-r^2)}\)</span> with <span class="math notranslate nohighlight">\(n-2\)</span> degrees of freedom.</p>
 <p><em>References:</em> F. Galton, “Co-relations and their Measurement, Chiefly
@@ -619,7 +619,7 @@ testing.</p>
 and <code class="xref py py-func docutils literal notranslate"><span class="pre">chi_square_independence()</span></code>
 compute this statistic, referred to <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.stats.chi2</span></code>, and the
 test suite cross-checks them against
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chisquare.html#scipy.stats.chisquare" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.chisquare()</span></code></a>/<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.chi2_contingency.html#scipy.stats.chi2_contingency" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">chi2_contingency()</span></code></a>.</p>
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.chisquare()</span></code>/<code class="xref py py-func docutils literal notranslate"><span class="pre">chi2_contingency()</span></code>.</p>
 <p><em>References:</em> K. Pearson, “On the Criterion that a Given System of
 Deviations from the Probable in the Case of a Correlated System of
 Variables is Such that it Can be Reasonably Supposed to have Arisen from
@@ -672,7 +672,7 @@ it by only a limited amount. It was one of the first rank-based
 statistics, an idea taken up again in the nonparametric tests of the
 1940s.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.correlation.spearman_correlation()</span></code>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html#scipy.stats.spearmanr" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.spearmanr()</span></code></a>. The tests verify the rank-difference
+wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.spearmanr()</span></code>. The tests verify the rank-difference
 formula above and that any monotone transformation gives
 <span class="math notranslate nohighlight">\(\rho = 1\)</span>.</p>
 <p><em>References:</em> C. Spearman, “The Proof and Measurement of Association
@@ -696,7 +696,7 @@ tails than the normal and approaches it only as the sample size grows.</p>
 and <code class="xref py py-func docutils literal notranslate"><span class="pre">two_sample_t_test()</span></code>
 implement this test, referred to <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.stats.t</span></code>, and are
 cross-checked against
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_1samp.html#scipy.stats.ttest_1samp" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.ttest_1samp()</span></code></a>/<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html#scipy.stats.ttest_ind" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">ttest_ind()</span></code></a>.</p>
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.ttest_1samp()</span></code>/<code class="xref py py-func docutils literal notranslate"><span class="pre">ttest_ind()</span></code>.</p>
 <p><em>References:</em> Student [W. S. Gosset], “The Probable Error of a Mean,”
 Biometrika 6(1) (1908), 1-25.</p>
 <div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="With only a handful of measurements, the standardized mean t = (\bar x - \mu_0)/(s/\sqrt n) is not normal: estimating the spread from the same small sample gives it heavier tails. Gosset (&quot;Student&quot;, 1908) derived its exact distribution. This example shows the heavy tails, how a normal cutoff misleads for small samples, and the one- and two-sample t-tests built on Student&#x27;s distribution."><img alt="" src="../_images/sphx_glr_plot_01_student_t_test_thumb.png" />
@@ -719,7 +719,7 @@ maximizers are the sample mean and the variance with divisor <span class="math n
 (not <span class="math notranslate nohighlight">\(n-1\)</span>): maximum likelihood is efficient, but not always
 unbiased.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.likelihood.maximum_likelihood_fit()</span></code>
-wraps the <code class="docutils literal notranslate"><span class="pre">fit</span></code> method of any <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/stats.html#module-scipy.stats" title="(in SciPy v1.18.0)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">scipy.stats</span></code></a> continuous
+wraps the <code class="docutils literal notranslate"><span class="pre">fit</span></code> method of any <code class="xref py py-mod docutils literal notranslate"><span class="pre">scipy.stats</span></code> continuous
 distribution and returns a
 <a class="reference internal" href="../api/statistics.html#mathematicskit.statistics.MaximumLikelihoodResult" title="mathematicskit.statistics.core.base.MaximumLikelihoodResult"><code class="xref py py-class docutils literal notranslate"><span class="pre">MaximumLikelihoodResult</span></code></a>.
 The tests check the closed-form normal and exponential estimates and
@@ -746,7 +746,7 @@ instead of a cascade of pairwise t-tests whose errors compound.</p>
 \[F = \frac{\text{between-group variance}}{\text{within-group variance}}\]</div>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.hypothesis_tests.one_way_anova()</span></code>
 implements this decomposition, referred to <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.stats.f</span></code>, and
-is cross-checked against <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html#scipy.stats.f_oneway" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.f_oneway()</span></code></a>.</p>
+is cross-checked against <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.f_oneway()</span></code>.</p>
 <p><em>References:</em> R. A. Fisher, <em>Statistical Methods for Research Workers</em>
 (Edinburgh: Oliver and Boyd, 1925), Ch. 7.</p>
 <div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Compares three fertilizer treatments&#x27; effect on plant growth, as in Fisher&#x27;s Rothamsted field trials. ANOVA splits the total variability into a between-groups and a within-groups sum of squares; their ratio, the F-statistic, tests all group means for equality in one test."><img alt="" src="../_images/sphx_glr_plot_04_one_way_anova_thumb.png" />
@@ -768,13 +768,13 @@ Yule-Walker equations. Autoregressive models became the foundation of
 time-series analysis, from Box-Jenkins forecasting to speech coding.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.time_series.yule_walker()</span></code>
 solves the Yule-Walker equations, a symmetric Toeplitz system, with
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.solve_toeplitz.html#scipy.linalg.solve_toeplitz" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.linalg.solve_toeplitz()</span></code></a>.
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.linalg.solve_toeplitz()</span></code>.
 <code class="xref py py-func docutils literal notranslate"><span class="pre">autocorrelation()</span></code>
 estimates the sample autocorrelation,
 <code class="xref py py-func docutils literal notranslate"><span class="pre">ar_autocorrelation()</span></code>
 gives the theoretical one, and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">simulate_ar()</span></code>
-simulates a model with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.lfilter.html#scipy.signal.lfilter" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.lfilter()</span></code></a>.</p>
+simulates a model with <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.lfilter()</span></code>.</p>
 <p><em>References:</em> G. U. Yule, “On a Method of Investigating Periodicities in
 Disturbed Series, with Special Reference to Wolfer’s Sunspot Numbers,”
 Philosophical Transactions of the Royal Society A 226 (1927), 267-298;
@@ -797,7 +797,7 @@ for <em>every</em> continuous <span class="math notranslate nohighlight">\(F\)</
 all continuous models. Nikolai Smirnov extended the idea in 1939 to
 testing whether two samples come from the same distribution.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.nonparametric.kolmogorov_smirnov_test()</span></code>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kstest.html#scipy.stats.kstest" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.kstest()</span></code></a> and <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ks_2samp.html#scipy.stats.ks_2samp" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.ks_2samp()</span></code></a>. The
+wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.kstest()</span></code> and <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.ks_2samp()</span></code>. The
 tests compute <span class="math notranslate nohighlight">\(D_n\)</span> directly from the sorted sample.</p>
 <p><em>References:</em> A. N. Kolmogorov, “Sulla determinazione empirica di una
 legge di distribuzione,” Giornale dell’Istituto Italiano degli Attuari
@@ -822,7 +822,7 @@ p-value that stays valid for counts too small for the chi-square
 approximation. The same example made randomization the foundation of
 experimental design.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.nonparametric.fisher_exact_test()</span></code>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.fisher_exact.html#scipy.stats.fisher_exact" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.fisher_exact()</span></code></a>. The tests reproduce the
+wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.fisher_exact()</span></code>. The tests reproduce the
 <span class="math notranslate nohighlight">\(1/70\)</span> and <span class="math notranslate nohighlight">\(17/70\)</span> p-values of the tea-tasting experiment.</p>
 <p><em>References:</em> R. A. Fisher, <em>The Design of Experiments</em> (Edinburgh:
 Oliver and Boyd, 1935), Ch. 2.</p>
@@ -895,7 +895,7 @@ two-sample version in 1947 as the statistic <span class="math notranslate nohigh
 pairs in which the first sample’s value is larger, and tabulated it.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.nonparametric.wilcoxon_signed_rank_test()</span></code>
 and <code class="xref py py-func docutils literal notranslate"><span class="pre">mann_whitney_u_test()</span></code>
-wrap <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html#scipy.stats.wilcoxon" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.wilcoxon()</span></code></a> and <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.mannwhitneyu.html#scipy.stats.mannwhitneyu" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.mannwhitneyu()</span></code></a>.
+wrap <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.wilcoxon()</span></code> and <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.mannwhitneyu()</span></code>.
 The tests check exact small-sample p-values such as <span class="math notranslate nohighlight">\(1/32\)</span> for
 five positive differences.</p>
 <p><em>References:</em> F. Wilcoxon, “Individual Comparisons by Ranking Methods,”
@@ -978,7 +978,7 @@ intervals or standard errors. No closed-form sampling distribution is
 needed. The price is thousands of recomputations, which by 1979
 computers could routinely afford.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.statistics.systems.bootstrap.bootstrap_confidence_interval()</span></code>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html#scipy.stats.bootstrap" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.bootstrap()</span></code></a>, which implements the percentile,
+wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.bootstrap()</span></code>, which implements the percentile,
 “basic”, and bias-corrected and accelerated (BCa) interval methods
 developed from Efron’s original proposal.</p>
 <p><em>References:</em> B. Efron, “Bootstrap Methods: Another Look at the
@@ -1008,7 +1008,7 @@ and <code class="xref py py-func docutils literal notranslate"><span class="pre"
 return adjusted p-values and rejection decisions in a
 <a class="reference internal" href="../api/statistics.html#mathematicskit.statistics.MultipleTestingResult" title="mathematicskit.statistics.core.base.MultipleTestingResult"><code class="xref py py-class docutils literal notranslate"><span class="pre">MultipleTestingResult</span></code></a>.
 The tests work a textbook example by hand and cross-check against
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.false_discovery_control.html#scipy.stats.false_discovery_control" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.false_discovery_control()</span></code></a> where available.</p>
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.false_discovery_control()</span></code> where available.</p>
 <p><em>References:</em> Y. Benjamini and Y. Hochberg, “Controlling the False
 Discovery Rate: A Practical and Powerful Approach to Multiple Testing,”
 Journal of the Royal Statistical Society B 57(1) (1995), 289-300.</p>

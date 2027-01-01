@@ -573,7 +573,7 @@ good enough starting guess.</p>
 implements this iteration, and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.numerical_analysis.utils.error_analysis.estimate_convergence_order()</span></code>
 measures its quadratic convergence order from the iterate history. The
-test suite cross-checks it against <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.newton.html#scipy.optimize.newton" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.newton()</span></code></a>.</p>
+test suite cross-checks it against <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.newton()</span></code>.</p>
 <p><em>References:</em> J. Raphson, <em>Analysis Aequationum Universalis</em> (London,
 1690); T. Simpson, <em>Essays on Several Curious and Useful Subjects in
 Speculative and Mix’d Mathematicks</em> (London, 1740).</p>
@@ -596,7 +596,7 @@ construction be checked against the other.</p>
 and <a class="reference internal" href="../api/numerical_analysis.html#mathematicskit.numerical_analysis.NewtonDividedDifference" title="mathematicskit.numerical_analysis.systems.interpolation.NewtonDividedDifference"><code class="xref py py-class docutils literal notranslate"><span class="pre">NewtonDividedDifference</span></code></a>
 implement both forms. They are tested against each other for exact
 agreement on the same data, and against
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.BarycentricInterpolator.html#scipy.interpolate.BarycentricInterpolator" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.BarycentricInterpolator</span></code></a> as an external
+<code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.BarycentricInterpolator</span></code> as an external
 check.</p>
 <p><em>References:</em> I. Newton, <em>Methodus Differentialis</em> (London, 1711); E.
 Waring, “Problems Concerning Interpolations,” Philosophical
@@ -624,7 +624,7 @@ cheap, as it is for polynomials.</p>
 records every iterate, and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">estimate_convergence_order()</span></code>
 measures its cubic rate. The tests check it against
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.newton.html#scipy.optimize.newton" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.newton()</span></code></a> called with <code class="docutils literal notranslate"><span class="pre">fprime2</span></code>, which runs the
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.newton()</span></code> called with <code class="docutils literal notranslate"><span class="pre">fprime2</span></code>, which runs the
 same iteration.</p>
 <p><em>References:</em> E. Halley, “Methodus nova accurata &amp; facilis inveniendi
 radices aequationum quarumcumque generaliter, sine praevia reductione,”
@@ -660,7 +660,7 @@ central-difference
 uses it to locate fixed points. The tests recover both intersections of
 a parabola and a line and the root <span class="math notranslate nohighlight">\((0.5, 0, -\pi/6)\)</span> of Burden
 and Faires’ three-equation example, agreeing with
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root.html#scipy.optimize.root" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.root()</span></code></a>, and check quadratic convergence.</p>
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.root()</span></code>, and check quadratic convergence.</p>
 <p><em>References:</em> T. Simpson, <em>Essays on Several Curious and Useful
 Subjects in Speculative and Mix’d Mathematicks</em> (London, 1740); T. J.
 Ypma, “Historical Development of the Newton-Raphson Method,” SIAM Review
@@ -769,7 +769,7 @@ with each “difference” between a node and its copy replaced by the
 derivative. Cubic Hermite pieces through pairs of nodes are the basis
 of many spline and curve-drawing methods.</p>
 <p><em>Implementation:</em> <a class="reference internal" href="../api/numerical_analysis.html#mathematicskit.numerical_analysis.HermiteInterpolant" title="mathematicskit.numerical_analysis.systems.interpolation.HermiteInterpolant"><code class="xref py py-class docutils literal notranslate"><span class="pre">mathematicskit.numerical_analysis.systems.interpolation.HermiteInterpolant</span></code></a>
-wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.KroghInterpolator.html#scipy.interpolate.KroghInterpolator" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.KroghInterpolator</span></code></a>, which treats
+wraps <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.KroghInterpolator</span></code>, which treats
 repeated nodes as derivative conditions. The tests check exact
 reproduction of a quintic from three nodes and the closed-form error
 <span class="math notranslate nohighlight">\(x^2(x-1)^2\)</span> for <span class="math notranslate nohighlight">\(x^4\)</span>.</p>
@@ -801,7 +801,7 @@ never oscillate. That property later made them the basis of Bézier
 curves.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.numerical_analysis.systems.approximation.bernstein_polynomial()</span></code>
 evaluates <span class="math notranslate nohighlight">\(B_n f\)</span> with binomial weights from
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binom.html#scipy.stats.binom" title="(in SciPy v1.18.0)"><code class="xref py py-data docutils literal notranslate"><span class="pre">scipy.stats.binom</span></code></a>. The tests check exact reproduction of
+<code class="xref py py-data docutils literal notranslate"><span class="pre">scipy.stats.binom</span></code>. The tests check exact reproduction of
 linear functions and the closed form for <span class="math notranslate nohighlight">\(x^2\)</span>.</p>
 <p><em>References:</em> K. Weierstrass, “Über die analytische Darstellbarkeit
 sogenannter willkürlicher Functionen einer reellen Veränderlichen,”
@@ -886,7 +886,7 @@ converges quadratically, like Newton’s method, without any derivative.</p>
 transforms a whole sequence, and
 <a class="reference internal" href="../api/numerical_analysis.html#mathematicskit.numerical_analysis.Steffensen" title="mathematicskit.numerical_analysis.systems.root_finding.Steffensen"><code class="xref py py-class docutils literal notranslate"><span class="pre">mathematicskit.numerical_analysis.systems.root_finding.Steffensen</span></code></a>
 records its iterates. The tests check it against
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fixed_point.html#scipy.optimize.fixed_point" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.fixed_point()</span></code></a> with <code class="docutils literal notranslate"><span class="pre">method=&quot;del2&quot;</span></code> and verify
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.fixed_point()</span></code> with <code class="docutils literal notranslate"><span class="pre">method=&quot;del2&quot;</span></code> and verify
 its quadratic order.</p>
 <p><em>References:</em> A. C. Aitken, “On Bernoulli’s numerical solution of
 algebraic equations,” Proceedings of the Royal Society of Edinburgh 46
@@ -945,7 +945,7 @@ through data without Runge-style oscillation, even at equally spaced
 nodes.</p>
 <p><em>Implementation:</em> <a class="reference internal" href="../api/numerical_analysis.html#mathematicskit.numerical_analysis.CubicSpline" title="mathematicskit.numerical_analysis.systems.splines.CubicSpline"><code class="xref py py-class docutils literal notranslate"><span class="pre">mathematicskit.numerical_analysis.systems.splines.CubicSpline</span></code></a>
 implements both natural and clamped boundary conditions, built on the
-banded-system solve in <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.CubicSpline.html#scipy.interpolate.CubicSpline" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.CubicSpline</span></code></a>.</p>
+banded-system solve in <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.interpolate.CubicSpline</span></code>.</p>
 <p><em>References:</em> I. J. Schoenberg, “Contributions to the Problem of
 Approximation of Equidistant Data by Analytic Functions,” Quarterly of
 Applied Mathematics 4 (1946), 45-99, 112-141.</p>

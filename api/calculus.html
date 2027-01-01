@@ -518,7 +518,7 @@ standard functions.</p>
 <dt class="sig sig-object py" id="mathematicskit.calculus.AdaptiveQuadrature">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">mathematicskit.calculus.</span></span><span class="sig-name descname"><span class="pre">AdaptiveQuadrature</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tol</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1e-08</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_depth</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">50</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/calculus/systems/quadrature.html#AdaptiveQuadrature"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.calculus.AdaptiveQuadrature" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#mathematicskit.calculus.Quadrature" title="mathematicskit.calculus.core.base.Quadrature"><code class="xref py py-class docutils literal notranslate"><span class="pre">Quadrature</span></code></a></p>
-<p>Adaptive quadrature with error estimation, via <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.quad()</span></code></a>.</p>
+<p>Adaptive quadrature with error estimation, via <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.quad()</span></code>.</p>
 <p><code class="docutils literal notranslate"><span class="pre">quad</span></code> wraps QUADPACK’s <code class="docutils literal notranslate"><span class="pre">QAGS</span></code>: adaptive subdivision plus
 Gauss-Kronrod extrapolation, refining subintervals where the
 integrand is hardest to approximate until the requested absolute
@@ -778,7 +778,7 @@ Mathematik 2 (1960), 197-205.</p>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">mathematicskit.calculus.</span></span><span class="sig-name descname"><span class="pre">GaussianQuadrature</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">5</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/calculus/systems/quadrature.html#GaussianQuadrature"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.calculus.GaussianQuadrature" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#mathematicskit.calculus.Quadrature" title="mathematicskit.calculus.core.base.Quadrature"><code class="xref py py-class docutils literal notranslate"><span class="pre">Quadrature</span></code></a></p>
 <p>Gauss-Legendre quadrature: exact for polynomials up to degree <code class="docutils literal notranslate"><span class="pre">2n</span> <span class="pre">-</span> <span class="pre">1</span></code>.</p>
-<p>Thin wrapper around <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.fixed_quad.html#scipy.integrate.fixed_quad" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.fixed_quad()</span></code></a>, which maps
+<p>Thin wrapper around <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.fixed_quad()</span></code>, which maps
 <span class="math notranslate nohighlight">\([-1, 1]\)</span> Gauss-Legendre nodes/weights onto <code class="docutils literal notranslate"><span class="pre">[a,</span> <span class="pre">b]</span></code>. For
 smooth integrands this needs far fewer evaluations than
 trapezoidal/Simpson for the same accuracy. See Burden &amp; Faires,
@@ -1019,7 +1019,7 @@ Videnskabers Selskabs Forhandlinger 28(7) (1955), 30-36.</p>
 <dd><p>Bases: <a class="reference internal" href="#mathematicskit.calculus.Quadrature" title="mathematicskit.calculus.core.base.Quadrature"><code class="xref py py-class docutils literal notranslate"><span class="pre">Quadrature</span></code></a></p>
 <p>Composite Simpson’s rule, <span class="math notranslate nohighlight">\(O(h^4)\)</span> global error.</p>
 <p>Fits a parabola through each pair of subintervals, via
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.simpson.html#scipy.integrate.simpson" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.simpson()</span></code></a> on <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">+</span> <span class="pre">1</span></code> equally spaced samples
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.simpson()</span></code> on <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">+</span> <span class="pre">1</span></code> equally spaced samples
 (requires <code class="docutils literal notranslate"><span class="pre">n</span></code> even). See Burden &amp; Faires, <em>Numerical Analysis</em>,
 10th ed., Ch. 4.4.</p>
 <dl class="field-list simple">
@@ -1117,7 +1117,7 @@ Mathematical Sciences 9(3) (1974), 721-741.</p>
 <p>Composite trapezoidal rule, <span class="math notranslate nohighlight">\(O(h^2)\)</span> global error.</p>
 <p><span class="math notranslate nohighlight">\(\int_a^b f\,dx \approx h\left[\tfrac12 f(x_0) + f(x_1) +
 \dots + f(x_{n-1}) + \tfrac12 f(x_n)\right]\)</span>, <span class="math notranslate nohighlight">\(h = (b-a)/n\)</span>,
-via <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.trapezoid.html#scipy.integrate.trapezoid" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.trapezoid()</span></code></a> on <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">+</span> <span class="pre">1</span></code> equally spaced
+via <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.trapezoid()</span></code> on <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">+</span> <span class="pre">1</span></code> equally spaced
 samples. See Burden &amp; Faires, <em>Numerical Analysis</em>, 10th ed., Ch. 4.3.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1455,7 +1455,7 @@ growing (an unbounded radius of convergence).</p>
 \[\int_a^b f\,dx \approx T_n - \sum_{k=1}^{m} \frac{B_{2k} h^{2k}}{(2k)!}
 \left(f^{(2k-1)}(b) - f^{(2k-1)}(a)\right),\]</div>
 <p>with Bernoulli numbers <span class="math notranslate nohighlight">\(B_{2k}\)</span> from
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.bernoulli.html#scipy.special.bernoulli" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.bernoulli()</span></code></a>. Each correction removes one more
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.bernoulli()</span></code>. Each correction removes one more
 even power of <span class="math notranslate nohighlight">\(h\)</span> from the trapezoidal error. Leonhard Euler
 (1735) and Colin Maclaurin (1742) found the formula independently.
 See Burden &amp; Faires, <em>Numerical Analysis</em>, 10th ed., Ch. 4.5.</p>

@@ -1775,7 +1775,7 @@ five-number summary (min, quartiles, max). See DeGroot &amp; Schervish,
 <p>Conditioning on both margins, the top-left count follows a
 hypergeometric distribution under independence, so the p-value is an
 exact sum of hypergeometric probabilities rather than a chi-square
-approximation. Wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.fisher_exact.html#scipy.stats.fisher_exact" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.fisher_exact()</span></code></a>. See R. A.
+approximation. Wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.fisher_exact()</span></code>. See R. A.
 Fisher, <em>The Design of Experiments</em> (1935), Ch. 2.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1874,8 +1874,8 @@ and avoids overshooting past the target.</p>
 <span class="math notranslate nohighlight">\(D_n = \sup_x |F_n(x) - F(x)|\)</span>. Kolmogorov (1933) showed that
 <span class="math notranslate nohighlight">\(\sqrt n D_n\)</span> has the same limiting distribution for <em>every</em>
 continuous <span class="math notranslate nohighlight">\(F\)</span>; Smirnov (1939) extended it to two samples.
-Wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kstest.html#scipy.stats.kstest" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.kstest()</span></code></a> (one sample) or
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ks_2samp.html#scipy.stats.ks_2samp" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.ks_2samp()</span></code></a> (two samples).</p>
+Wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.kstest()</span></code> (one sample) or
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.ks_2samp()</span></code> (two samples).</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -1982,7 +1982,7 @@ intercept term). <code class="docutils literal notranslate"><span class="pre">co
 <dd><p>Mann-Whitney U (Wilcoxon rank-sum) test for two independent samples.</p>
 <p><span class="math notranslate nohighlight">\(U\)</span> counts the pairs <span class="math notranslate nohighlight">\((x_i, y_j)\)</span> with <span class="math notranslate nohighlight">\(x_i &gt; y_j\)</span>
 (ties count one half); <span class="math notranslate nohighlight">\(U/(n_1 n_2)\)</span> estimates
-<span class="math notranslate nohighlight">\(P(X &gt; Y)\)</span>. Wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.mannwhitneyu.html#scipy.stats.mannwhitneyu" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.mannwhitneyu()</span></code></a>. See
+<span class="math notranslate nohighlight">\(P(X &gt; Y)\)</span>. Wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.mannwhitneyu()</span></code>. See
 Wilcoxon (1945) and H. B. Mann &amp; D. R. Whitney, Ann. Math. Statist.
 18(1) (1947), 50-60.</p>
 <dl class="field-list simple">
@@ -2022,7 +2022,7 @@ Soc. A 222, 309-368.</p>
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>data</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://numpy.org/doc/stable/reference/generated/numpy.ndarray.html#numpy.ndarray" title="(in NumPy v2.5)"><code class="xref py py-class docutils literal notranslate"><span class="pre">ndarray</span></code></a></span>)</p></li>
-<li><p><strong>distribution</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a> | <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.rv_continuous.html#scipy.stats.rv_continuous" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">rv_continuous</span></code></a></span>) – A continuous <code class="docutils literal notranslate"><span class="pre">scipy.stats</span></code> distribution or its name
+<li><p><strong>distribution</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a> | <code class="xref py py-class docutils literal notranslate"><span class="pre">rv_continuous</span></code></span>) – A continuous <code class="docutils literal notranslate"><span class="pre">scipy.stats</span></code> distribution or its name
 (<code class="docutils literal notranslate"><span class="pre">&quot;norm&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;expon&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;gamma&quot;</span></code>, …).</p></li>
 <li><p><strong>**fixed</strong> – Parameters held fixed rather than estimated, using <code class="docutils literal notranslate"><span class="pre">scipy</span></code>’s
 <code class="docutils literal notranslate"><span class="pre">f</span></code>-prefix convention (e.g. <code class="docutils literal notranslate"><span class="pre">floc=0</span></code>).</p></li>
@@ -2217,7 +2217,7 @@ Sec. 11.3.</p>
          {\sqrt{\sum_i (x_i - \bar x)^2 \sum_i (y_i - \bar y)^2}},\]</div>
 <p>with the p-value from <span class="math notranslate nohighlight">\(t = r\sqrt{(n-2)/(1-r^2)}\)</span> referred to
 Student’s t with <span class="math notranslate nohighlight">\(n-2\)</span> degrees of freedom (exact for bivariate
-normal data). Wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html#scipy.stats.pearsonr" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.pearsonr()</span></code></a>. See Pearson (1896),
+normal data). Wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.pearsonr()</span></code>. See Pearson (1896),
 Phil. Trans. R. Soc. A 187, 253-318.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2320,7 +2320,7 @@ and Statistics</em>, 4th ed., Sec. 9.5.</p>
 <dt class="sig sig-object py" id="mathematicskit.statistics.simulate_ar">
 <span class="sig-prename descclassname"><span class="pre">mathematicskit.statistics.</span></span><span class="sig-name descname"><span class="pre">simulate_ar</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">coefficients</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigma</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mean</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">burn_in</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">500</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/statistics/systems/time_series.html#simulate_ar"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.statistics.simulate_ar" title="Link to this definition">#</a></dt>
 <dd><p>Simulate <span class="math notranslate nohighlight">\(X_t - \mu = \sum_k \phi_k (X_{t-k} - \mu) + \varepsilon_t\)</span>, <span class="math notranslate nohighlight">\(\varepsilon_t \sim \mathcal N(0, \sigma^2)\)</span>.</p>
-<p>The recursion is run by <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.lfilter.html#scipy.signal.lfilter" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.lfilter()</span></code></a>, and the first
+<p>The recursion is run by <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.lfilter()</span></code>, and the first
 <code class="docutils literal notranslate"><span class="pre">burn_in</span></code> values are discarded so the returned series is close to
 stationary.</p>
 <dl class="field-list simple">
@@ -2358,7 +2358,7 @@ their average rank). Without ties it reduces to Spearman’s formula</p>
 <div class="math notranslate nohighlight">
 \[\rho = 1 - \frac{6 \sum_i d_i^2}{n(n^2 - 1)},\]</div>
 <p>where <span class="math notranslate nohighlight">\(d_i\)</span> is the difference between the two ranks of
-observation <span class="math notranslate nohighlight">\(i\)</span>. Wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html#scipy.stats.spearmanr" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.spearmanr()</span></code></a>. See
+observation <span class="math notranslate nohighlight">\(i\)</span>. Wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.spearmanr()</span></code>. See
 Spearman (1904), Am. J. Psychol. 15(1), 72-101.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -2486,7 +2486,7 @@ Statistics</em>, 4th ed., Sec. 9.8.</p>
 <p>Ranks the absolute differences <span class="math notranslate nohighlight">\(|x_i - y_i|\)</span> and sums the ranks
 of the positive ones, <span class="math notranslate nohighlight">\(W^+\)</span>. Under <span class="math notranslate nohighlight">\(H_0\)</span> (differences
 symmetric about 0) each sign is a fair coin flip, which gives an
-exact null distribution. Wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html#scipy.stats.wilcoxon" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.wilcoxon()</span></code></a>. See F.
+exact null distribution. Wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.stats.wilcoxon()</span></code>. See F.
 Wilcoxon, Biometrics Bulletin 1(6) (1945), 80-83.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>

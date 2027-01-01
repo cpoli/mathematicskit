@@ -710,7 +710,7 @@ adjacency dict of dicts (<code class="docutils literal notranslate"><span class=
 explicit weight default to 1.0. Deliberately has no algorithms of its
 own beyond construction/conversion – every algorithm lives in
 <code class="docutils literal notranslate"><span class="pre">systems/</span></code>, most calling <a class="reference internal" href="#mathematicskit.graph_theory.Graph.to_sparse" title="mathematicskit.graph_theory.Graph.to_sparse"><code class="xref py py-func docutils literal notranslate"><span class="pre">to_sparse()</span></code></a> to hand a
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html#scipy.sparse.csr_matrix" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.sparse.csr_matrix</span></code></a> to <code class="docutils literal notranslate"><span class="pre">scipy.sparse.csgraph</span></code>.</p>
+<code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.sparse.csr_matrix</span></code> to <code class="docutils literal notranslate"><span class="pre">scipy.sparse.csgraph</span></code>.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -776,7 +776,7 @@ own beyond construction/conversion – every algorithm lives in
 <dl class="py method">
 <dt class="sig sig-object py" id="mathematicskit.graph_theory.Graph.to_sparse">
 <span class="sig-name descname"><span class="pre">to_sparse</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/graph_theory/core/base.html#Graph.to_sparse"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.graph_theory.Graph.to_sparse" title="Link to this definition">#</a></dt>
-<dd><p>Build a <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html#scipy.sparse.csr_matrix" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.sparse.csr_matrix</span></code></a> adjacency/weight matrix.</p>
+<dd><p>Build a <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.sparse.csr_matrix</span></code> adjacency/weight matrix.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Returns<span class="colon">:</span></dt>
 <dd class="field-odd"><p><em>scipy.sparse.csr_matrix, shape (n_vertices, n_vertices)</em></p>
@@ -1176,7 +1176,7 @@ NP-complete decision problem, 3-colorability).</p>
 <p>Unlike <a class="reference internal" href="#mathematicskit.graph_theory.dijkstra_shortest_paths" title="mathematicskit.graph_theory.dijkstra_shortest_paths"><code class="xref py py-func docutils literal notranslate"><span class="pre">dijkstra_shortest_paths()</span></code></a>, tolerates negative edge
 weights (raising if a negative-weight cycle is reachable, since
 shortest paths are then undefined). Via
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.bellman_ford.html#scipy.sparse.csgraph.bellman_ford" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.bellman_ford()</span></code></a>. See Cormen et al.,
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.bellman_ford()</span></code>. See Cormen et al.,
 <em>Introduction to Algorithms</em>, 3rd ed., Ch. 24.1.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1384,7 +1384,7 @@ weighted). Exact for integer counts up to about <span class="math notranslate no
 <span class="sig-prename descclassname"><span class="pre">mathematicskit.graph_theory.</span></span><span class="sig-name descname"><span class="pre">dijkstra_shortest_paths</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">graph</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sources</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/graph_theory/systems/shortest_paths.html#dijkstra_shortest_paths"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.graph_theory.dijkstra_shortest_paths" title="Link to this definition">#</a></dt>
 <dd><p>Single- or multi-source shortest paths via Dijkstra’s algorithm.</p>
 <p>Requires non-negative edge weights. Via
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.dijkstra.html#scipy.sparse.csgraph.dijkstra" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.dijkstra()</span></code></a>. See Cormen et al.,
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.dijkstra()</span></code>. See Cormen et al.,
 <em>Introduction to Algorithms</em>, 3rd ed., Ch. 24.3.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1515,7 +1515,7 @@ the first and last are equal.</p>
 <p><span class="math notranslate nohighlight">\(O(n^3)\)</span> dynamic program over intermediate vertices –
 typically preferred over running Dijkstra/Bellman-Ford from every
 source when the graph is dense. Via
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.floyd_warshall.html#scipy.sparse.csgraph.floyd_warshall" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.floyd_warshall()</span></code></a>. See Cormen et al.,
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.floyd_warshall()</span></code>. See Cormen et al.,
 <em>Introduction to Algorithms</em>, 3rd ed., Ch. 25.2.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
@@ -1672,7 +1672,7 @@ to <code class="docutils literal notranslate"><span class="pre">start</span></co
 <dt class="sig sig-object py" id="mathematicskit.graph_theory.kruskal_mst">
 <span class="sig-prename descclassname"><span class="pre">mathematicskit.graph_theory.</span></span><span class="sig-name descname"><span class="pre">kruskal_mst</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">graph</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/graph_theory/systems/spanning_tree.html#kruskal_mst"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.graph_theory.kruskal_mst" title="Link to this definition">#</a></dt>
 <dd><p>Minimum spanning tree via Kruskal’s algorithm.</p>
-<p>Via <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.minimum_spanning_tree.html#scipy.sparse.csgraph.minimum_spanning_tree" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.minimum_spanning_tree()</span></code></a>, which sorts
+<p>Via <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.minimum_spanning_tree()</span></code>, which sorts
 edges by weight and adds each one that doesn’t close a cycle
 (tracked internally with a disjoint-set structure) until every
 vertex is connected. See Cormen et al., <em>Introduction to Algorithms</em>,
@@ -1707,7 +1707,7 @@ vertex is connected. See Cormen et al., <em>Introduction to Algorithms</em>,
 <span class="sig-prename descclassname"><span class="pre">mathematicskit.graph_theory.</span></span><span class="sig-name descname"><span class="pre">max_flow_min_cut</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">graph</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sink</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">method</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'dinic'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/graph_theory/systems/max_flow.html#max_flow_min_cut"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.graph_theory.max_flow_min_cut" title="Link to this definition">#</a></dt>
 <dd><p>Maximum flow from <cite>source</cite> to <cite>sink</cite>, and the corresponding minimum cut.</p>
 <p>Edge weights are used as integer capacities (required by
-<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.maximum_flow.html#scipy.sparse.csgraph.maximum_flow" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_flow()</span></code></a>, which needs integer-valued
+<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_flow()</span></code>, which needs integer-valued
 capacities). The minimum cut is found by a reachability search from
 <cite>source</cite> in the residual graph (<code class="docutils literal notranslate"><span class="pre">capacity</span> <span class="pre">-</span> <span class="pre">flow</span></code>): by the
 max-flow min-cut theorem, the set of edges from reachable to
@@ -1720,7 +1720,7 @@ Algorithms</em>, 3rd ed., Ch. 26.2, Theorem 26.6.</p>
 <li><p><strong>graph</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="#mathematicskit.graph_theory.Graph" title="mathematicskit.graph_theory.core.base.Graph"><code class="xref py py-class docutils literal notranslate"><span class="pre">Graph</span></code></a></span>) – Directed, with positive integer edge weights (capacities).</p></li>
 <li><p><strong>source</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a></span>)</p></li>
 <li><p><strong>sink</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/functions.html#int" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a></span>)</p></li>
-<li><p><strong>method</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Forwarded to <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.maximum_flow.html#scipy.sparse.csgraph.maximum_flow" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_flow()</span></code></a>.</p></li>
+<li><p><strong>method</strong> (<span class="sphinx_autodoc_typehints-type"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a></span>) – Forwarded to <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_flow()</span></code>.</p></li>
 </ul>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
@@ -1937,7 +1937,7 @@ polynomial time.</p>
 <span class="sig-prename descclassname"><span class="pre">mathematicskit.graph_theory.</span></span><span class="sig-name descname"><span class="pre">spectral_analysis</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">graph</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/graph_theory/systems/spectral.html#spectral_analysis"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.graph_theory.spectral_analysis" title="Link to this definition">#</a></dt>
 <dd><p>Graph Laplacian, its spectrum, algebraic connectivity, and spectral bipartition.</p>
 <p>The (combinatorial) Laplacian <span class="math notranslate nohighlight">\(L = D - A\)</span> (degree matrix minus
-adjacency), via <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.laplacian.html#scipy.sparse.csgraph.laplacian" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.laplacian()</span></code></a>, is symmetric
+adjacency), via <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.laplacian()</span></code>, is symmetric
 positive semi-definite for an undirected graph, with smallest
 eigenvalue always 0 (eigenvector: all-ones). The second-smallest
 eigenvalue (the <em>algebraic connectivity</em>, or Fiedler value) is
