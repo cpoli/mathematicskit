@@ -227,7 +227,8 @@ testing convention in [CLAUDE.md](CLAUDE.md).
 ## Docs
 
 Built docs are hosted at <https://cpoli.github.io/mathematicskit/>, served from
-the `gh-pages` branch. To build locally:
+the `gh-pages` branch, which every push to `main` updates once the docs
+build passes. To build locally:
 
 ```bash
 pip install -e ".[docs]"
