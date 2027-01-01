@@ -590,7 +590,7 @@ geometry: a polyhedron with a hole through it gives 0 instead of 2. It
 was the first topological invariant, later generalized as the Euler
 characteristic.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.geometry.systems.polyhedra.polyhedron_counts()</span></code>
-takes the convex hull of 3D points with <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.ConvexHull</span></code>,
+takes the convex hull of 3D points with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.ConvexHull.html#scipy.spatial.ConvexHull" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.ConvexHull</span></code></a>,
 merges its coplanar triangles back into true faces, and returns the
 counts. The tests verify all five Platonic solids and random hulls.</p>
 <p><em>References:</em> L. Euler, “Elementa doctrinae solidorum,” Novi
@@ -644,7 +644,7 @@ that plane twists, pulling the curve out of a flat shape.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.geometry.systems.curves.frenet_serret_frame()</span></code>
 computes this frame and both scalar invariants. It takes derivatives
 with <a class="reference external" href="https://numpy.org/doc/stable/reference/generated/numpy.gradient.html#numpy.gradient" title="(in NumPy v2.5)"><code class="xref py py-func docutils literal notranslate"><span class="pre">numpy.gradient()</span></code></a> and arc length with
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.cumulative_trapezoid()</span></code>, and is checked against the
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.cumulative_trapezoid.html#scipy.integrate.cumulative_trapezoid" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.cumulative_trapezoid()</span></code></a>, and is checked against the
 closed-form constant curvature and torsion of a circular helix.</p>
 <p><em>References:</em> J. F. Frenet, “Sur les courbes à double courbure” (Ph.D.
 thesis, Université de Toulouse, 1847), condensed in Journal de
@@ -752,7 +752,7 @@ how well a polygon approximates a curve, and to prove that iterated
 function systems converge to their fractal attractors.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.geometry.systems.distances.hausdorff_distance()</span></code>
 combines the two one-sided distances from
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.spatial.distance.directed_hausdorff()</span></code>. The example measures
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.directed_hausdorff.html#scipy.spatial.distance.directed_hausdorff" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.spatial.distance.directed_hausdorff()</span></code></a>. The example measures
 inscribed polygons against a circle, where the exact answer is
 <span class="math notranslate nohighlight">\(1 - \cos(\pi/n)\)</span>.</p>
 <p><em>References:</em> D. Pompeiu, “Sur la continuité des fonctions de
@@ -774,7 +774,7 @@ three dimensions in 1850. The construction is now used far beyond
 mathematics, from modeling crystal grain boundaries to drawing
 service-area maps for a network of facilities.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.geometry.systems.triangulation.voronoi_diagram()</span></code>
-computes this partition with <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.Voronoi</span></code>.</p>
+computes this partition with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.Voronoi.html#scipy.spatial.Voronoi" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.Voronoi</span></code></a>.</p>
 <p><em>References:</em> G. Voronoi, “Nouvelles applications des paramètres
 continus à la théorie des formes quadratiques. Deuxième mémoire:
 Recherches sur les parallélloèdres primitifs,” Journal für die reine
@@ -794,9 +794,9 @@ needle-like triangles that cause numerical trouble in interpolation and
 finite-element meshing. They are also exactly the dual graph of the
 corresponding Voronoi diagram.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.geometry.systems.triangulation.delaunay_triangulation()</span></code>
-wraps <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.Delaunay</span></code> (Qhull), and
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.Delaunay.html#scipy.spatial.Delaunay" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.Delaunay</span></code></a> (Qhull), and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">voronoi_diagram()</span></code>
-wraps <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.Voronoi</span></code> for its dual.</p>
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.Voronoi.html#scipy.spatial.Voronoi" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.Voronoi</span></code></a> for its dual.</p>
 <p><em>References:</em> B. Delaunay, “Sur la sphère vide,” Bulletin de l’Académie
 des Sciences de l’URSS, Classe des Sciences Mathématiques et Naturelles
 6 (1934), 793-800.</p>
@@ -841,7 +841,7 @@ point.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.geometry.systems.convex_hull.graham_scan()</span></code>
 implements this angular sweep as a teaching comparison. The primary
 API is <code class="xref py py-func docutils literal notranslate"><span class="pre">convex_hull()</span></code>,
-which wraps <code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.ConvexHull</span></code> (the Qhull library).</p>
+which wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.ConvexHull.html#scipy.spatial.ConvexHull" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.ConvexHull</span></code></a> (the Qhull library).</p>
 <p><em>References:</em> R. L. Graham, “An Efficient Algorithm for Determining the
 Convex Hull of a Finite Planar Set,” Information Processing Letters
 1(4) (1972), 132-133.</p>
@@ -890,7 +890,7 @@ optimal.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.geometry.systems.proximity.closest_pair()</span></code>
 implements the divide-and-conquer algorithm, merging the halves by
 height as it returns. The tests check it against
-<code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.cKDTree</span></code>, the library route for the same query.</p>
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.cKDTree.html#scipy.spatial.cKDTree" title="(in SciPy v1.18.0)"><code class="xref py py-class docutils literal notranslate"><span class="pre">scipy.spatial.cKDTree</span></code></a>, the library route for the same query.</p>
 <p><em>References:</em> M. I. Shamos and D. Hoey, “Closest-Point Problems,” in
 <em>16th Annual Symposium on Foundations of Computer Science</em> (IEEE,
 1975), 151-162.</p>

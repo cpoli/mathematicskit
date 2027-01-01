@@ -780,7 +780,7 @@ labelled small triangle is an approximate fixed point.</p>
 labels the vertices of <code class="xref py py-func docutils literal notranslate"><span class="pre">triangle_grid()</span></code>
 that way, finds a fully labelled triangle and returns a
 <code class="docutils literal notranslate"><span class="pre">FixedPointResult</span></code>. The tests compare the result with
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.fsolve()</span></code> as the grid is refined.</p>
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.fsolve.html#scipy.optimize.fsolve" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.fsolve()</span></code></a> as the grid is refined.</p>
 <p><em>References:</em> L. E. J. Brouwer, “Über Abbildung von
 Mannigfaltigkeiten,” Mathematische Annalen 71 (1911), 97-115.</p>
 <div class="sphx-glr-thumbnails"><div class="sphx-glr-thumbcontainer" tooltip="Every continuous map of a disc (or triangle) to itself has a fixed point. The proof here is constructive. Label each vertex of a fine triangulation with a coordinate the map does not increase. That labelling obeys Sperner&#x27;s rule, so some small triangle carries all three labels, and on it the map nearly fixes every coordinate. Refining the grid closes in on a fixed point, which matches a Newton-type solve with scipy.optimize.fsolve."><img alt="" src="../_images/sphx_glr_plot_02_brouwer_fixed_point_thumb.png" />
@@ -898,7 +898,7 @@ groups. As the Vietoris-Rips complex it became the standard way to turn
 a point cloud into a space, since it needs only pairwise distances, and
 it is the clique complex of the neighbourhood graph.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.topology.systems.point_clouds.vietoris_rips_complex()</span></code>
-uses <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.spatial.distance.pdist()</span></code> for the distances and grows
+uses <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.pdist.html#scipy.spatial.distance.pdist" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.spatial.distance.pdist()</span></code></a> for the distances and grows
 cliques with <code class="xref py py-func docutils literal notranslate"><span class="pre">clique_simplices()</span></code>.
 The tests check a regular hexagon at the scales where it is a circle
 and where it fills in.</p>
@@ -946,7 +946,7 @@ along two circles gives a torus, and the connecting map
 <span class="math notranslate nohighlight">\(H_2(T^2) \to H_1(A\cap B)\)</span> explains the torus’s second loop.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.topology.systems.homology.mayer_vietoris()</span></code>
 computes the rank of <span class="math notranslate nohighlight">\(H_k(A\cap B) \to H_k(A)\oplus H_k(B)\)</span> from
-cycle bases (<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.linalg.null_space()</span></code>). It predicts the Betti
+cycle bases (<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.null_space.html#scipy.linalg.null_space" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.linalg.null_space()</span></code></a>). It predicts the Betti
 numbers of the union from exactness and checks them against a direct
 computation. The tests cover the torus, a circle from two arcs and
 disjoint pieces.</p>
@@ -974,7 +974,7 @@ keeps a simplex when the smallest circle enclosing its points, from
 <a class="reference internal" href="../api/geometry.html#mathematicskit.geometry.min_enclosing_circle" title="mathematicskit.geometry.min_enclosing_circle"><code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.geometry.min_enclosing_circle()</span></code></a>, has radius at most
 <span class="math notranslate nohighlight">\(r\)</span>. <code class="xref py py-func docutils literal notranslate"><span class="pre">planar_betti_numbers()</span></code>
 counts the components and holes of the union of discs with
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.ndimage.label()</span></code>, independently. The tests check the nerve
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.label.html#scipy.ndimage.label" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.ndimage.label()</span></code></a>, independently. The tests check the nerve
 theorem and the inclusions between Čech and Rips complexes.</p>
 <p><em>References:</em> P. Alexandroff, “Über den allgemeinen Dimensionsbegriff
 und seine Beziehungen zur elementaren geometrischen Anschauung,”
@@ -1055,7 +1055,7 @@ Gromov-Hausdorff distance. Stability is what justifies persistent
 homology as a statistic.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.topology.systems.persistence.bottleneck_distance()</span></code>
 bisects over the candidate values, testing each for a perfect matching
-with <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_bipartite_matching()</span></code>. The tests
+with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.maximum_bipartite_matching.html#scipy.sparse.csgraph.maximum_bipartite_matching" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_bipartite_matching()</span></code></a>. The tests
 check <span class="math notranslate nohighlight">\(d_B \le \|f - g\|_\infty\)</span> for noisy signals and small cases
 by hand.</p>
 <p><em>References:</em> D. Cohen-Steiner, H. Edelsbrunner and J. Harer,
@@ -1077,7 +1077,7 @@ hide. In 2011 Nicolau, Levine and Carlsson used it to find a subgroup of
 breast cancers with excellent survival.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.topology.systems.point_clouds.mapper_graph()</span></code>
 clusters each slice by single linkage with
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.cluster.hierarchy.linkage()</span></code> and returns a <code class="docutils literal notranslate"><span class="pre">MapperResult</span></code>
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.cluster.hierarchy.linkage.html#scipy.cluster.hierarchy.linkage" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.cluster.hierarchy.linkage()</span></code></a> and returns a <code class="docutils literal notranslate"><span class="pre">MapperResult</span></code>
 whose <code class="docutils literal notranslate"><span class="pre">graph</span></code> is a simplicial complex.
 <code class="xref py py-func docutils literal notranslate"><span class="pre">plot_mapper_graph()</span></code>
 draws it. The tests check that a noisy circle gives a graph with one

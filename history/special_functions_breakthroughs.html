@@ -585,7 +585,7 @@ for large arguments.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.special_functions.systems.gamma_beta.stirling_factorial()</span></code>
 evaluates the leading formula, and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">stirling_log_gamma()</span></code> sums the series with a
-chosen number of Bernoulli terms from <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.bernoulli()</span></code>.
+chosen number of Bernoulli terms from <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.bernoulli.html#scipy.special.bernoulli" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.bernoulli()</span></code></a>.
 The tests check the <span class="math notranslate nohighlight">\(1/(12n)\)</span> error and show that at small
 <span class="math notranslate nohighlight">\(x\)</span> the error eventually grows again as terms are added.</p>
 <p><em>References:</em> J. Stirling, <em>Methodus Differentialis: sive Tractatus de
@@ -616,7 +616,7 @@ solutions, the principal branch <span class="math notranslate nohighlight">\(W_0
 mix exponentials and powers can be solved with <span class="math notranslate nohighlight">\(W\)</span>. For example,
 <span class="math notranslate nohighlight">\(x^x = y\)</span> has the solution <span class="math notranslate nohighlight">\(x = \ln y / W(\ln y)\)</span>.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.special_functions.systems.lambert_w.lambert_w()</span></code> wraps
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.lambertw()</span></code> and returns a real result on the real
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.lambertw.html#scipy.special.lambertw" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.lambertw()</span></code></a> and returns a real result on the real
 branches. The tests check <span class="math notranslate nohighlight">\(we^w = z\)</span>, the omega constant
 <span class="math notranslate nohighlight">\(W(1) = e^{-W(1)}\)</span>, and both branches at
 <span class="math notranslate nohighlight">\(z = -\tfrac12\ln 2\)</span>.</p>
@@ -709,7 +709,7 @@ hydrogen atom’s wavefunctions.</p>
 and <code class="xref py py-func docutils literal notranslate"><span class="pre">laguerre_polynomial()</span></code>
 wrap <a class="reference external" href="https://numpy.org/doc/stable/reference/generated/numpy.polynomial.hermite.hermval.html#numpy.polynomial.hermite.hermval" title="(in NumPy v2.5)"><code class="xref py py-func docutils literal notranslate"><span class="pre">numpy.polynomial.hermite.hermval()</span></code></a>/<a class="reference external" href="https://numpy.org/doc/stable/reference/generated/numpy.polynomial.laguerre.lagval.html#numpy.polynomial.laguerre.lagval" title="(in NumPy v2.5)"><code class="xref py py-func docutils literal notranslate"><span class="pre">lagval()</span></code></a>.
 Their orthogonality against each family’s weight is verified
-numerically with <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.quad()</span></code> over an infinite domain.</p>
+numerically with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.quad()</span></code></a> over an infinite domain.</p>
 <p><em>References:</em> C. Hermite, “Sur un nouveau développement en série des
 fonctions,” Comptes Rendus de l’Académie des Sciences 58 (1864), 93-100,
 266-273; E. Laguerre, “Sur l’intégrale
@@ -777,7 +777,7 @@ Gustav Doetsch’s textbooks of the 1930s, gave the method a rigorous
 footing, and in that form it became the working language of control
 engineering.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.special_functions.systems.laplace_transform.laplace_transform()</span></code>
-evaluates the defining integral with <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.quad()</span></code>, for
+evaluates the defining integral with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.quad()</span></code></a>, for
 real or complex <span class="math notranslate nohighlight">\(s\)</span>. The tests check it against the table pairs
 for <span class="math notranslate nohighlight">\(e^{-at}\)</span>, <span class="math notranslate nohighlight">\(t^2\)</span>, <span class="math notranslate nohighlight">\(te^{-t}\)</span>, <span class="math notranslate nohighlight">\(1-e^{-t}\)</span>, and
 <span class="math notranslate nohighlight">\(\sin t\)</span>.</p>
@@ -1016,7 +1016,7 @@ such as <span class="math notranslate nohighlight">\(\zeta(-1) = -1/12\)</span>,
 zeros lie on the line <span class="math notranslate nohighlight">\(\operatorname{Re} s = \tfrac12\)</span>. That
 conjecture, the Riemann hypothesis, is still unproved.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.special_functions.systems.zeta.riemann_zeta()</span></code> wraps
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.zeta()</span></code> on the real line, including its analytic
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.zeta.html#scipy.special.zeta" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.zeta()</span></code></a> on the real line, including its analytic
 continuation to <span class="math notranslate nohighlight">\(s &lt; 1\)</span>. <code class="xref py py-func docutils literal notranslate"><span class="pre">euler_product()</span></code>
 hand-rolls the truncated product over primes from a sieve of
 Eratosthenes. The tests check <span class="math notranslate nohighlight">\(\zeta(2)\)</span>, <span class="math notranslate nohighlight">\(\zeta(4)\)</span>, and
@@ -1152,11 +1152,11 @@ transform <span class="math notranslate nohighlight">\(s = 2(1 - z^{-1})/(1 + z^
 to discrete time.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.special_functions.systems.filters.butterworth_filter()</span></code>
 and <code class="xref py py-func docutils literal notranslate"><span class="pre">chebyshev1_filter()</span></code>
-wrap <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.butter()</span></code>/<code class="xref py py-func docutils literal notranslate"><span class="pre">cheby1()</span></code>;
+wrap <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.butter.html#scipy.signal.butter" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.butter()</span></code></a>/<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.cheby1.html#scipy.signal.cheby1" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">cheby1()</span></code></a>;
 <code class="xref py py-func docutils literal notranslate"><span class="pre">frequency_response()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.freqz()</span></code> and
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.freqz.html#scipy.signal.freqz" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.freqz()</span></code></a> and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">apply_filter()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.lfilter()</span></code>/<code class="xref py py-func docutils literal notranslate"><span class="pre">filtfilt()</span></code>. The
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.lfilter.html#scipy.signal.lfilter" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.lfilter()</span></code></a>/<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.filtfilt.html#scipy.signal.filtfilt" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">filtfilt()</span></code></a>. The
 tests check the Butterworth magnitude against the bilinear-transformed
 closed form for several orders, and the Chebyshev passband ripple bounds.</p>
 <p><em>References:</em> S. Butterworth, “On the theory of filter amplifiers,”
@@ -1188,9 +1188,9 @@ functions.</p>
 and <code class="xref py py-func docutils literal notranslate"><span class="pre">transfer_function()</span></code>
 evaluate the defining sums by Horner’s rule;
 <code class="xref py py-func docutils literal notranslate"><span class="pre">poles_zeros()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.tf2zpk()</span></code> and reports stability; and
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.tf2zpk.html#scipy.signal.tf2zpk" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.tf2zpk()</span></code></a> and reports stability; and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">inverse_z_transform()</span></code>
-expands <span class="math notranslate nohighlight">\(H(z)\)</span> in partial fractions with <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.residuez()</span></code>
+expands <span class="math notranslate nohighlight">\(H(z)\)</span> in partial fractions with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.residuez.html#scipy.signal.residuez" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.residuez()</span></code></a>
 and inverts each term, including repeated poles. The tests check the
 geometric-series pair, the DFT on the unit circle, the double-pole pair
 <span class="math notranslate nohighlight">\((n+1)p^n\)</span>, and the damped cosine from a complex pole pair.</p>
@@ -1223,11 +1223,11 @@ and FFT convolution is now how long filters, reverberation, and
 cross-correlation are computed.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.special_functions.systems.convolution.convolve_direct()</span></code>
 and <code class="xref py py-func docutils literal notranslate"><span class="pre">convolve_fft()</span></code>
-wrap <a class="reference external" href="https://numpy.org/doc/stable/reference/generated/numpy.convolve.html#numpy.convolve" title="(in NumPy v2.5)"><code class="xref py py-func docutils literal notranslate"><span class="pre">numpy.convolve()</span></code></a> and <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.fftconvolve()</span></code>;
+wrap <a class="reference external" href="https://numpy.org/doc/stable/reference/generated/numpy.convolve.html#numpy.convolve" title="(in NumPy v2.5)"><code class="xref py py-func docutils literal notranslate"><span class="pre">numpy.convolve()</span></code></a> and <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.fftconvolve.html#scipy.signal.fftconvolve" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.fftconvolve()</span></code></a>;
 <code class="xref py py-func docutils literal notranslate"><span class="pre">circular_convolve()</span></code>
 applies the DFT convolution theorem directly;
 <code class="xref py py-func docutils literal notranslate"><span class="pre">cross_correlate()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.correlate()</span></code>; and
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.correlate.html#scipy.signal.correlate" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.correlate()</span></code></a>; and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">compare_convolution_methods()</span></code>
 times the direct and FFT methods against each other. The tests check
 polynomial multiplication, agreement of the two methods, circular
@@ -1298,7 +1298,7 @@ near-optimal family built from the modified Bessel function
 stopband attenuation, and Kaiser gave empirical formulas for the
 <span class="math notranslate nohighlight">\(\beta\)</span> and <span class="math notranslate nohighlight">\(N\)</span> that meet a given specification.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.special_functions.systems.filters.fir_window_filter()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.firwin()</span></code> with any window, including
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.firwin.html#scipy.signal.firwin" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.signal.firwin()</span></code></a> with any window, including
 <code class="docutils literal notranslate"><span class="pre">(&quot;kaiser&quot;,</span> <span class="pre">beta)</span></code>. The tests check that the filter is symmetric
 (linear phase), has unit DC gain, and has the phase of a pure delay of
 <span class="math notranslate nohighlight">\((N-1)/2\)</span> samples.</p>

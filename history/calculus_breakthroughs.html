@@ -630,7 +630,7 @@ the rule is spectrally accurate for smooth periodic integrands, whose
 endpoint terms cancel.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.calculus.systems.quadrature.euler_maclaurin_trapezoid()</span></code>
 adds the correction terms, using Bernoulli numbers from
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.bernoulli()</span></code>, to the trapezoidal rule. The tests
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.bernoulli.html#scipy.special.bernoulli" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.special.bernoulli()</span></code></a>, to the trapezoidal rule. The tests
 confirm that each extra term reduces the error by orders of magnitude.</p>
 <p><em>References:</em> L. Euler, “Inventio summae cuiusque seriei ex dato
 termino generali,” Commentarii Academiae Scientiarum Petropolitanae 8
@@ -651,7 +651,7 @@ Newton-Cotes rules. Although it is built from parabolas, Simpson’s rule
 integrates cubics exactly, and its composite form converges at fourth
 order, <span class="math notranslate nohighlight">\(O(h^4)\)</span>, against the trapezoidal rule’s <span class="math notranslate nohighlight">\(O(h^2)\)</span>.</p>
 <p><em>Implementation:</em> <a class="reference internal" href="../api/calculus.html#mathematicskit.calculus.SimpsonsRule" title="mathematicskit.calculus.systems.quadrature.SimpsonsRule"><code class="xref py py-class docutils literal notranslate"><span class="pre">mathematicskit.calculus.systems.quadrature.SimpsonsRule</span></code></a>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.simpson()</span></code>. The tests check exactness on a
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.simpson.html#scipy.integrate.simpson" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.simpson()</span></code></a>. The tests check exactness on a
 cubic, and the example compares its convergence with the trapezoidal
 rule.</p>
 <p><em>References:</em> T. Simpson, <em>Mathematical Dissertations on a Variety of
@@ -671,7 +671,7 @@ degree an equally spaced rule with the same number of points achieves.
 Carl Gustav Jacob Jacobi showed in 1826 that these nodes are the roots
 of the degree-<span class="math notranslate nohighlight">\(n\)</span> Legendre polynomial.</p>
 <p><em>Implementation:</em> <a class="reference internal" href="../api/calculus.html#mathematicskit.calculus.GaussianQuadrature" title="mathematicskit.calculus.systems.quadrature.GaussianQuadrature"><code class="xref py py-class docutils literal notranslate"><span class="pre">mathematicskit.calculus.systems.quadrature.GaussianQuadrature</span></code></a>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.fixed_quad()</span></code>, and
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.fixed_quad.html#scipy.integrate.fixed_quad" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.fixed_quad()</span></code></a>, and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">legendre_nodes_and_weights()</span></code>
 wraps <a class="reference external" href="https://numpy.org/doc/stable/reference/generated/numpy.polynomial.legendre.leggauss.html#numpy.polynomial.legendre.leggauss" title="(in NumPy v2.5)"><code class="xref py py-func docutils literal notranslate"><span class="pre">numpy.polynomial.legendre.leggauss()</span></code></a> for the underlying
 node and weight computation.</p>
@@ -871,7 +871,7 @@ QUADPACK library through the 1970s and published it as a book in 1983.
 It gave the idea its definitive, extensively validated implementation,
 which SciPy still ships essentially unchanged.</p>
 <p><em>Implementation:</em> <a class="reference internal" href="../api/calculus.html#mathematicskit.calculus.AdaptiveQuadrature" title="mathematicskit.calculus.systems.quadrature.AdaptiveQuadrature"><code class="xref py py-class docutils literal notranslate"><span class="pre">mathematicskit.calculus.systems.quadrature.AdaptiveQuadrature</span></code></a>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.quad()</span></code>, which runs QUADPACK’s <code class="docutils literal notranslate"><span class="pre">QAGS</span></code>
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.quad.html#scipy.integrate.quad" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.integrate.quad()</span></code></a>, which runs QUADPACK’s <code class="docutils literal notranslate"><span class="pre">QAGS</span></code>
 routine under the hood.</p>
 <p><em>References:</em> R. Piessens, E. de Doncker-Kapenga, C. W. Überhuber, and
 D. K. Kahaner, <em>QUADPACK: A Subroutine Package for Automatic

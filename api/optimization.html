@@ -1903,7 +1903,7 @@ LP relaxation, then splits on a fractional variable
 <span class="math notranslate nohighlight">\(x_j = t\)</span> into the subproblems <span class="math notranslate nohighlight">\(x_j \leq \lfloor t \rfloor\)</span>
 and <span class="math notranslate nohighlight">\(x_j \geq \lceil t \rceil\)</span>, pruning any branch whose
 relaxation cannot beat the best integer solution found so far. This
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.milp()</span></code> (HiGHS branch-and-cut).</p>
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html#scipy.optimize.milp" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.milp()</span></code></a> (HiGHS branch-and-cut).</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -2014,7 +2014,7 @@ of the inequality constraints, <span class="math notranslate nohighlight">\(\leq
 <dd><p>Solve the equality-constrained Lagrange stationarity system.</p>
 <p>Finds <code class="docutils literal notranslate"><span class="pre">(x*,</span> <span class="pre">lambda*)</span></code> satisfying <span class="math notranslate nohighlight">\(\nabla f(x^*) + J_h(x^*)^T
 \lambda^* = 0\)</span> and <span class="math notranslate nohighlight">\(h(x^*) = 0\)</span> simultaneously, via
-<code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.root()</span></code> on the stacked system – the standard way
+<a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root.html#scipy.optimize.root" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.root()</span></code></a> on the stacked system – the standard way
 to <em>locate</em> a constrained stationary point once you’ve written down
 the first-order (Lagrange) conditions symbolically. See Nocedal &amp;
 Wright, <em>Numerical Optimization</em>, 2nd ed., Ch. 12.2-12.3.</p>
@@ -2090,7 +2090,7 @@ differences if omitted.</p></li>
 <dt class="sig sig-object py" id="mathematicskit.optimization.linear_program">
 <span class="sig-prename descclassname"><span class="pre">mathematicskit.optimization.</span></span><span class="sig-name descname"><span class="pre">linear_program</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">c</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">a_ub</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b_ub</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">a_eq</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b_eq</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bounds</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">method</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'highs'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mathematicskit/optimization/systems/linear_programming.html#linear_program"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mathematicskit.optimization.linear_program" title="Link to this definition">#</a></dt>
 <dd><p>Solve a linear program <span class="math notranslate nohighlight">\(\min_x c^T x\)</span> subject to <span class="math notranslate nohighlight">\(A_{ub}x \leq b_{ub}\)</span>, <span class="math notranslate nohighlight">\(A_{eq}x = b_{eq}\)</span>.</p>
-<p>Thin wrapper around <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.linprog()</span></code> (<code class="docutils literal notranslate"><span class="pre">method=&quot;highs&quot;</span></code>,
+<p>Thin wrapper around <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linprog.html#scipy.optimize.linprog" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.linprog()</span></code></a> (<code class="docutils literal notranslate"><span class="pre">method=&quot;highs&quot;</span></code>,
 scipy’s default modern solver, which dispatches between a dual
 simplex and an interior-point method depending on problem structure).
 See Nocedal &amp; Wright, <em>Numerical Optimization</em>, 2nd ed., Ch. 13.</p>

@@ -664,7 +664,7 @@ Dinitz (published as “Dinic”) gave it an efficient blocking-flow form in
 1970, and Jack Edmonds and Richard Karp proved a polynomial time bound
 for a shortest-augmenting-path version in 1972.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.graph_theory.systems.max_flow.max_flow_min_cut()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_flow()</span></code> (Dinitz’s algorithm by
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.maximum_flow.html#scipy.sparse.csgraph.maximum_flow" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_flow()</span></code></a> (Dinitz’s algorithm by
 default). It derives the corresponding minimum cut from the residual
 graph of the resulting flow, which is the certificate the max-flow
 min-cut theorem guarantees.</p>
@@ -687,7 +687,7 @@ John Hopcroft and Richard Karp’s 1973 algorithm finds a maximum matching
 in <span class="math notranslate nohighlight">\(O(E\sqrt V)\)</span> time by augmenting along many shortest
 alternating paths at once, and it remains the standard method.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.graph_theory.systems.matching.bipartite_matching()</span></code>
-calls <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_bipartite_matching()</span></code> (the
+calls <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.maximum_bipartite_matching.html#scipy.sparse.csgraph.maximum_bipartite_matching" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.maximum_bipartite_matching()</span></code></a> (the
 Hopcroft-Karp algorithm) and then builds a minimum vertex cover by
 König’s construction. The tests check on random bipartite graphs that
 the cover covers every edge and has the same size as the matching.</p>
@@ -736,7 +736,7 @@ showed in 1957 that it runs in <span class="math notranslate nohighlight">\(O(n^
 that Carl Gustav Jacob Jacobi had described an equivalent method in
 work published posthumously in 1890.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.graph_theory.systems.assignment.solve_assignment()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.linear_sum_assignment()</span></code>. The tests compare
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html#scipy.optimize.linear_sum_assignment" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.optimize.linear_sum_assignment()</span></code></a>. The tests compare
 it with brute force over all <span class="math notranslate nohighlight">\(6!\)</span> assignments, for both
 minimization and maximization.</p>
 <p><em>References:</em> H. W. Kuhn, “The Hungarian Method for the Assignment
@@ -761,7 +761,7 @@ strategies differ – building a forest versus growing a single tree –
 and the difference is easy to see when they run side by side on the
 same graph.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.graph_theory.systems.spanning_tree.kruskal_mst()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.minimum_spanning_tree()</span></code> (Kruskal-based).
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.minimum_spanning_tree.html#scipy.sparse.csgraph.minimum_spanning_tree" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.minimum_spanning_tree()</span></code></a> (Kruskal-based).
 <code class="xref py py-func docutils literal notranslate"><span class="pre">prim_mst()</span></code> keeps
 Prim’s algorithm hand-rolled for this side-by-side comparison, not as a
 competing primary API.</p>
@@ -785,7 +785,7 @@ whose shortest distance is known, one vertex at a time. It remains the
 standard algorithm for single-source shortest paths whenever edge
 weights are non-negative.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.graph_theory.systems.shortest_paths.dijkstra_shortest_paths()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.dijkstra()</span></code>. For graphs with negative
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.dijkstra.html#scipy.sparse.csgraph.dijkstra" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.dijkstra()</span></code></a>. For graphs with negative
 edge weights, where Dijkstra’s greedy assumption breaks down,
 <code class="xref py py-func docutils literal notranslate"><span class="pre">bellman_ford_shortest_paths()</span></code>
 wraps the Bellman-Ford algorithm (Lester Ford Jr., 1956; Richard
@@ -813,7 +813,7 @@ samples <span class="math notranslate nohighlight">\(G(n, p)\)</span>, and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.graph_theory.systems.components.giant_component_fraction()</span></code>
 measures the largest component using
 <code class="xref py py-func docutils literal notranslate"><span class="pre">connected_components()</span></code>,
-which wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.connected_components()</span></code>. The
+which wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.connected_components.html#scipy.sparse.csgraph.connected_components" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.connected_components()</span></code></a>. The
 example compares simulations with the theoretical curve.</p>
 <p><em>References:</em> P. Erdős and A. Rényi, “On Random Graphs I,”
 Publicationes Mathematicae Debrecen 6 (1959), 290-297; P. Erdős and A.
@@ -838,7 +838,7 @@ distances are updated by</p>
 <span class="math notranslate nohighlight">\(O(n^3)\)</span> time. Negative edge weights are allowed, as long as
 there are no negative cycles.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.graph_theory.systems.shortest_paths.floyd_warshall_shortest_paths()</span></code>
-wraps <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.floyd_warshall()</span></code>. The tests and
+wraps <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.floyd_warshall.html#scipy.sparse.csgraph.floyd_warshall" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.floyd_warshall()</span></code></a>. The tests and
 example confirm that it agrees with running Dijkstra’s algorithm from
 every vertex.</p>
 <p><em>References:</em> R. W. Floyd, “Algorithm 97: Shortest Path,”
@@ -882,7 +882,7 @@ The sign pattern of the corresponding eigenvector splits the vertices
 into two well-separated communities, the simplest form of spectral
 clustering.</p>
 <p><em>Implementation:</em> <code class="xref py py-func docutils literal notranslate"><span class="pre">mathematicskit.graph_theory.systems.spectral.spectral_analysis()</span></code>
-computes this Laplacian (with <code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.laplacian()</span></code>),
+computes this Laplacian (with <a class="reference external" href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.laplacian.html#scipy.sparse.csgraph.laplacian" title="(in SciPy v1.18.0)"><code class="xref py py-func docutils literal notranslate"><span class="pre">scipy.sparse.csgraph.laplacian()</span></code></a>),
 its full spectrum (with <a class="reference external" href="https://numpy.org/doc/stable/reference/generated/numpy.linalg.eigh.html#numpy.linalg.eigh" title="(in NumPy v2.5)"><code class="xref py py-func docutils literal notranslate"><span class="pre">numpy.linalg.eigh()</span></code></a>), and the
 Fiedler-vector bipartition.</p>
 <p><em>References:</em> M. Fiedler, “Algebraic Connectivity of Graphs,”
